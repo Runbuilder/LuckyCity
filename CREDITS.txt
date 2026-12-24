@@ -164,6 +164,9 @@ Beetlemuse · Car Go Fast! · https://freesound.org/people/Beetlemuse/sounds/678
 형태를 단순화하고 재질의 크기를 줄였습니다. 전시실과 등장 사건은 게임을 위해 재구성한 허구입니다.
 Pensive Bodhisattva 3D data © National Museum of Korea · KOGL Type 1 (source indicated). Simplified for the game.
 
+이야기 장면 이미지 · 실제 인물이 아닌 가상 인물을 생성형 AI(GPT 이미지 2.6)로 제작하고 게임에서 깊이와 움직임을 더했습니다.
+남문 전당포 내부 벽면 이미지 · 생성형 AI(GPT 이미지 2.6)
+
 
 전투와 이야기의 음악 및 현장 녹음
 2026-12-21 확인 · Creative Commons CC0 1.0 Universal
