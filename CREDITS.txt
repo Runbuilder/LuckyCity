@@ -325,6 +325,11 @@ Splash, Big #1   https://bigsoundbank.com/splash-big-1-s1519.html
 Splash, Big #3   https://bigsoundbank.com/splash-big-3-s1521.html
 Cliff #1         https://bigsoundbank.com/cliff-1-s2570.html
 
+격투·타격·관중·포격 효과음 / common/field/strike53.mp3
+ElevenLabs Sound Effects V3 (fal.ai) 생성 · 2026-12-30
+https://elevenlabs.io/sound-effects-terms
+생성한 소리를 잘라 음역과 음량을 다듬고, 직접 계산한 저음과 울림을 겹쳐 하나의 파일로 만들었습니다.
+
 
 SUIT
 
